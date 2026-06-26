@@ -1,5 +1,16 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Configuração da API
+
+Crie um arquivo `.env.local` na raiz do projeto com as variáveis abaixo:
+
+```bash
+API_URL=https://sua-api.com
+API_KEY=sua-chave-secreta
+```
+
+O arquivo `.env.local` já fica fora do Git. Use `.env.example` como base para compartilhar apenas os nomes das variáveis, nunca os valores reais.
+
 ## Getting Started
 
 First, run the development server:
